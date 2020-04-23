@@ -1,4 +1,5 @@
 # あなたのいいところ診断について
+[https://chidoriy.github.io/assessment/assessment.html](https://chidoriy.github.io/assessment/assessment.html)
 ### 使い方
 あなたの名前を入力して、診断するボタンをおしてください。
 
